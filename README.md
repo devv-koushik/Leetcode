@@ -28,6 +28,7 @@
 | [0050-powx-n](https://github.com/devv-koushik/Leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/devv-koushik/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/devv-koushik/Leetcode/tree/master/0069-sqrtx) |
+| [0258-add-digits](https://github.com/devv-koushik/Leetcode/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/devv-koushik/Leetcode/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/devv-koushik/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/devv-koushik/Leetcode/tree/master/0509-fibonacci-number) |
@@ -102,9 +103,14 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/devv-koushik/Leetcode/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/devv-koushik/Leetcode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/devv-koushik/Leetcode/tree/master/0412-fizz-buzz) |
 ## Memoization
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/devv-koushik/Leetcode/tree/master/0509-fibonacci-number) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/devv-koushik/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
