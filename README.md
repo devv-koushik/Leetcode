@@ -27,6 +27,7 @@
 | [0050-powx-n](https://github.com/devv-koushik/Leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/devv-koushik/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/devv-koushik/Leetcode/tree/master/0069-sqrtx) |
+| [0412-fizz-buzz](https://github.com/devv-koushik/Leetcode/tree/master/0412-fizz-buzz) |
 ## Binary Search
 |  |
 | ------- |
@@ -69,6 +70,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/devv-koushik/Leetcode/tree/master/0020-valid-parentheses) |
+| [0412-fizz-buzz](https://github.com/devv-koushik/Leetcode/tree/master/0412-fizz-buzz) |
 ## Stack
 |  |
 | ------- |
@@ -94,4 +96,5 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/devv-koushik/Leetcode/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/devv-koushik/Leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
