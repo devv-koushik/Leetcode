@@ -29,6 +29,7 @@
 | [0066-plus-one](https://github.com/devv-koushik/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/devv-koushik/Leetcode/tree/master/0069-sqrtx) |
 | [0412-fizz-buzz](https://github.com/devv-koushik/Leetcode/tree/master/0412-fizz-buzz) |
+| [0509-fibonacci-number](https://github.com/devv-koushik/Leetcode/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -54,11 +55,13 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/devv-koushik/Leetcode/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/devv-koushik/Leetcode/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/devv-koushik/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/devv-koushik/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0509-fibonacci-number](https://github.com/devv-koushik/Leetcode/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -98,4 +101,8 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/devv-koushik/Leetcode/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/devv-koushik/Leetcode/tree/master/0412-fizz-buzz) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/devv-koushik/Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
