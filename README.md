@@ -12,6 +12,7 @@
 | [0088-merge-sorted-array](https://github.com/git-00000/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/devv-koushik/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0238-product-of-array-except-self](https://github.com/devv-koushik/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/devv-koushik/Leetcode/tree/master/0283-move-zeroes) |
 | [1480-running-sum-of-1d-array](https://github.com/devv-koushik/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
@@ -20,6 +21,7 @@
 | [0042-trapping-rain-water](https://github.com/devv-koushik/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/devv-koushik/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/git-00000/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0283-move-zeroes](https://github.com/devv-koushik/Leetcode/tree/master/0283-move-zeroes) |
 ## Math
 |  |
 | ------- |
