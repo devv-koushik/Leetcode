@@ -53,6 +53,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/devv-koushik/Leetcode/tree/master/0075-sort-colors) |
+| [0242-valid-anagram](https://github.com/devv-koushik/Leetcode/tree/master/0242-valid-anagram) |
 ## Quicksort
 |  |
 | ------- |
@@ -86,6 +87,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/devv-koushik/Leetcode/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/devv-koushik/Leetcode/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/devv-koushik/Leetcode/tree/master/0412-fizz-buzz) |
 ## Stack
 |  |
@@ -122,4 +124,8 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/devv-koushik/Leetcode/tree/master/0258-add-digits) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/devv-koushik/Leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
